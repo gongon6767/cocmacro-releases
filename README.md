@@ -1,4 +1,4 @@
-# CoC Macro releases
+# simple coc macro
 
 Installers for CoC Macro, a Clash of Clans macro for Google Play Games on PC (Windows).
 
