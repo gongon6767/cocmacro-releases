@@ -2,7 +2,7 @@
 
 Installers for CoC Macro, a Clash of Clans macro for Google Play Games on PC (Windows).
 
-**Download:** open the [latest release](https://github.com/goncalo12345677/cocmacro-releases/releases/latest) and run `CoC_Macro_Setup.exe`.
+**Download:** open the [latest release](https://github.com/gongon6767/cocmacro-releases/releases/latest) and run `CoC_Macro_Setup.exe`.
 
 The installer isn't signed, so Windows may say "Windows protected your PC". Click **More info**, then **Run anyway**.
 
